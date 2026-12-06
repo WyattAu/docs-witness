@@ -1,0 +1,14 @@
+# docs-witness
+
+> Deterministic WASI snippet execution witnesses for docs sites: fresh wasmtime instance per run, fuel-bounded, captured stdout/exit/fuel, serializable payload. docs-core extension program (SPEC.md REQ-W). Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [docs-witness](https://docs.rs/docs-witness): v0.1.1, Deterministic WASI snippet execution witnesses for docs sites: fresh wasmtime instance per run, fuel-bounded, captured stdout/exit/fuel, serializable payload. docs-core extension program (SPEC.md REQ-W)
+
+## Docs
+
+- [docs-witness site](https://docs-witness.wyattau.com/)
+- [Source](https://github.com/WyattAu/docs-witness)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
